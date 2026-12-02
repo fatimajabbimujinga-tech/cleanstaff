@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/services.html",
+      "destination": "/#secteurs",
+      "permanent": true
+    },
+    {
+      "source": "/tarifs.html",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/commander.html",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/cgv.html",
+      "destination": "/mentions-legales.html",
+      "permanent": true
+    }
+  ]
+}
