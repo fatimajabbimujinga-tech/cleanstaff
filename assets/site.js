@@ -3,7 +3,7 @@
   var onScroll=function(){if(h){h.classList.toggle('scrolled',window.scrollY>8)}};
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   var b=document.querySelector('.burger'),m=document.getElementById('menu');
-  if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')})}
+  if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Fermer':'Menu'})}
   document.querySelectorAll('.has-sub>button').forEach(function(btn){
     btn.addEventListener('click',function(e){var li=btn.parentElement;var o=li.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');e.stopPropagation()})
   });
